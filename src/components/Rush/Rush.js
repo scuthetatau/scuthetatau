@@ -124,7 +124,6 @@ const Rush = () => {
                             <span className="relative z-10">Interested in Winter Rush '27?</span>
                             <span className="material-icons-outlined absolute right-4 top-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-all">arrow_forward</span>
                         </a>
-                        }
                     </div>
                 </div>
                 <div className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
