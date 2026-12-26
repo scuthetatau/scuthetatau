@@ -114,7 +114,7 @@ const Rush = () => {
                         <a className="px-8 py-4 border-2 border-white text-white font-bold uppercase tracking-widest rounded-sm hover:bg-white hover:text-black transition-all" href="#schedule">
                             View Schedule
                         </a>
-                        */
+                        */}
                         <a
                             className="group relative px-8 py-4 bg-accent text-black font-bold uppercase tracking-widest rounded-sm overflow-hidden transition-all hover:pr-12"
                             href="https://docs.google.com/forms/d/e/1FAIpQLSeT6i9wLfbqXxpnwiJSoCSQDIksrDgdsQtJB8NL5g1JhvGzvQ/viewform"
